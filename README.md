@@ -4,7 +4,7 @@
 
 Versión digital y esquemática, en mapas conceptuales, del capítulo 3 del Manual de Trabajos de Grado del Politécnico Santiago Mariño. Su objetivo es facilitar a estudiantes y tutores la comprensión de las **exigencias metodológicas**.
 
-[![Ver resumen](https://img.shields.io/badge/Ver_resumen-resumen--cap--3-3D5CE0?style=for-the-badge&logo=vercel&logoColor=white)](https://resumen-cap-3.vercel.app)
+[![Ver resumen](docs/badges/ver-resumen-resumen-cap-3.svg)](https://resumen-cap-3.vercel.app)
 
 </div>
 
@@ -22,4 +22,4 @@ Versión digital y esquemática, en mapas conceptuales, del capítulo 3 del Manu
 
 Desarrollado por **Sneider Araque**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
